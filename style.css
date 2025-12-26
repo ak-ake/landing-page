@@ -1,0 +1,17 @@
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #f8f8f8;
+}
+.logo img {
+    height: 40px;
+}
+.navigation a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: darkorchid;
+    font-weight: bold;
+}
